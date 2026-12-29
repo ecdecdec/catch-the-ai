@@ -4,4 +4,4 @@ Paste a few sentences that a chatbot wrote in your language, tap the words that 
 
 One HTML file, no server. Nothing you type leaves your browser.
 
-https://ecdecdec.github.io/catch-the-ai/
+To try it, download `index.html` and open it in a browser.
